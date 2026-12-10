@@ -1,0 +1,76 @@
+# Task Management System
+
+## About Project
+A REST API-based Task Management System developed using Node.js, Express.js and MongoDB. It allows users to create, view, update, delete, search and filter tasks.
+
+## Features
+- Create new tasks
+- View all tasks
+- View task by ID
+- Update task details
+- Delete tasks
+- Filter tasks by status
+- Filter tasks by priority
+- Search tasks by title
+- Sort tasks
+- Task summary
+- Input validation
+- Error handling
+- MongoDB database integration
+
+## Technologies Used
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JavaScript
+- dotenv
+- Postman
+
+## Installation
+
+```bash
+git clone YOUR_REPOSITORY_URL
+cd YOUR_PROJECT_FOLDER
+npm install
+```
+
+## Environment Variables
+
+Create a `.env` file:
+
+```env
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+```
+
+## Run Project
+
+```bash
+npm run dev
+```
+
+## API Endpoints
+
+| Method | Endpoint | Purpose |
+|---|---|---|
+| GET | / | Server status |
+| POST | /api/tasks | Create task |
+| GET | /api/tasks | Get all tasks |
+| GET | /api/tasks/:id | Get task by ID |
+| PATCH | /api/tasks/:id | Update task |
+| DELETE | /api/tasks/:id | Delete task |
+| GET | /api/tasks?status=Pending | Filter status |
+| GET | /api/tasks?priority=High | Filter priority |
+| GET | /api/tasks?search=assignment | Search tasks |
+| GET | /api/tasks?sort=latest | Sort tasks |
+| GET | /api/tasks/stats | Task summary |
+
+## Testing
+All API endpoints are tested using Postman.
+
+## AI Usage
+AI was used for learning, debugging and understanding code.
+
+## Author
+Your Name
